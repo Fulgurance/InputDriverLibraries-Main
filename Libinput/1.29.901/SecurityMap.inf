@@ -90,3 +90,233 @@ DESCRIPTORS
     acl:
     selinux:
         label: policy
+
+    target:       /usr/libexec/libinput/libinput-analyze
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/libinput/libinput-analyze-buttons
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/libinput/libinput-analyze-per-slot-delta
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/libinput/libinput-analyze-recording
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/libinput/libinput-analyze-touch-down-state
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/libinput/libinput-debug-events
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/libinput/libinput-debug-tablet
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/libinput/libinput-debug-tablet-pad
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/libinput/libinput-list-devices
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/libinput/libinput-list-kernel-devices
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/libinput/libinput-measure
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/libinput/libinput-measure-fuzz
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/libinput/libinput-measure-touch-size
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/libinput/libinput-measure-touchpad-pressure
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/libinput/libinput-measure-touchpad-size
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/libinput/libinput-measure-touchpad-tap
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/libinput/libinput-quirks
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/libinput/libinput-record
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/libinput/libinput-replay
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/libinput/libinput-test
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/lib/udev/libinput-device-group
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/lib/udev/libinput-fuzz-extract
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/lib/udev/libinput-fuzz-to-zero
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy

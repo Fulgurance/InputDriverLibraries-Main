@@ -11,9 +11,9 @@ DESCRIPTION
 WEBSITE
     https://www.freedesktop.org/wiki/Software/libevdev/
 DEPENDENCIES
-        @ProgrammingTools-Main:Check>=0.15.2
-        @ProgrammingTools-Main:Meson>=1.6.0
-        @ProgrammingTools-Main:Ninja>=1.12.1
+    @ProgrammingTools-Main:Check>=0.15.2
+    @ProgrammingTools-Main:Meson>=1.6.0
+    @ProgrammingTools-Main:Ninja>=1.12.1
 KERNELDEPENDENCIES
     CONFIG_INPUT
     CONFIG_INPUT_EVDEV

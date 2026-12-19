@@ -11,7 +11,7 @@ DESCRIPTION
 WEBSITE
     https://www.freedesktop.org/wiki/Software/libevdev/
 DEPENDENCIES
-        @ProgrammingTools-Main:Check>=0.15.2
+    @ProgrammingTools-Main:Check>=0.15.2
 KERNELDEPENDENCIES
     CONFIG_INPUT
     CONFIG_INPUT_EVDEV

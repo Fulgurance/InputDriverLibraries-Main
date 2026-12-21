@@ -1,5 +1,3 @@
-PORT
-    InputDriverLibraries-Main
 NAME
     Libinput
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Library to handle input devices in Wayland compositors and to provide a generic X.Org input driver
+    Interprets keyboard, pointer and touch events for graphical desktop environments.
 WEBSITE
     https://www.freedesktop.org/wiki/Software/libinput
 DEPENDENCIES

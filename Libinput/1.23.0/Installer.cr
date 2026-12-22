@@ -19,21 +19,21 @@ class Target < ISM::Software
                                     -Dlibwacom=false                        \
                                     -Dudev-dir=/usr/lib/udev                \
                                     -Ddebug-gui=false",
-                        path:       mainWorkDirectoryPath)
+                        path:       sourcePath)
     end
     
     def build
         super
 
-        runNinjaCommand(path: buildDirectoryPath)
+        runNinjaCommand(path: buildPath)
     end
     
     def prepareInstallation
         super
 
         runNinjaCommand(arguments:      "install",
-                        path:           buildDirectoryPath,
-                        environment:    {"DESTDIR" => "#{builtSoftwareDirectoryPath}#{rootPath}"})
+                        path:           buildPath,
+                        environment:    {"DESTDIR" => "#{stagedPath}"})
     end
 
 end

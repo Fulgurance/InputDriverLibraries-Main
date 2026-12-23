@@ -9,6 +9,7 @@ DESCRIPTION
 WEBSITE
     https://www.freedesktop.org/wiki/Software/libinput
 DEPENDENCIES
+    @ProgrammingTools-Main:Meson>=1.6.0
     @InputDriverLibraries-Main:Libevdev>=1.13.1
     @InputDriverLibraries-Main:Mtdev>=1.1.6
     @FileSystems-Main:Eudev>=3.2.14

@@ -12,3 +12,6 @@ DEPENDENCIES
     @InputDriverLibraries-Main:Libevdev>=1.13.1
     @InputDriverLibraries-Main:Mtdev>=1.1.6
     @FileSystems-Main:Eudev>=3.2.14
+KERNELDEPENDENCIES
+    CONFIG_INPUT
+    CONFIG_INPUT_EVDEV
